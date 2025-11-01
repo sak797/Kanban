@@ -44,9 +44,32 @@ The production build will be in the `dist` directory.
 ## Technology Stack
 
 - **React 18** - UI library
-- **react-beautiful-dnd** - Drag and drop functionality
+- **@hello-pangea/dnd** - Drag and drop functionality (React 18 compatible fork)
 - **Vite** - Build tool and development server
 - **CSS3** - Styling
+
+## Deployment
+
+### Deploy to Vercel (Recommended)
+
+1. **Via Vercel Website (Easiest)**:
+   - Go to [vercel.com](https://vercel.com) and sign in with GitHub
+   - Click "Add New..." → "Project"
+   - Import your `Kanban` repository
+   - Click "Deploy" (Vercel auto-detects Vite projects)
+   - Your app will be live in 1-2 minutes!
+
+2. **Via Vercel CLI**:
+   ```bash
+   npm install -g vercel
+   vercel login
+   vercel --prod
+   ```
+
+For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md).
+
+### Live Demo
+Once deployed, you can access your Kanban board at a URL like: `https://kanban-yourusername.vercel.app`
 
 ## Project Structure
 
